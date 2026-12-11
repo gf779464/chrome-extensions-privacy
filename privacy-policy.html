@@ -19,10 +19,10 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <div class="meta">Last updated: December 10, 2026 · Applies to AdVault, CleanExport, and DualSub Chrome Extensions</div>
+  <div class="meta">Last updated: December 11, 2026 · Applies to AdVault, CleanExport, and DualSub Chrome Extensions</div>
 
   <div class="box">
-    <strong>Plain-English Summary:</strong> We do <strong>not</strong> operate any backend server that collects, stores, sells, or analyzes your browsing history, saved ads, AI chats, or vocabulary. All extension data stays strictly inside your own browser (<code>chrome.storage</code> and local Downloads). Payments and license restoration are handled exclusively by <strong>ExtensionPay</strong> and <strong>Stripe</strong>.
+    <strong>Plain-English Summary:</strong> We do <strong>not</strong> operate any backend server that collects, stores, sells, or analyzes your browsing history, saved ads, AI chats, or vocabulary. All extension data stays strictly inside your own browser (<code>chrome.storage</code> and local Downloads). Payments, tax compliance, and license key verification are handled exclusively by <strong>Dodo Payments</strong> (Merchant of Record).
   </div>
 
   <h2>1. Data Processed Locally (Never Sent to Us)</h2>
@@ -32,11 +32,12 @@
     <li><strong>DualSub (for YouTube™):</strong> Reads caption tracks on <code>youtube.com</code> to display dual subtitles, and stores your display preferences and saved vocabulary deck locally in your browser. Where supported by Chrome, optional on-device translation uses Chrome's built-in Translator API locally without external transmission.</li>
   </ul>
 
-  <h2>2. Payment &amp; License Data (ExtensionPay &amp; Stripe)</h2>
-  <p>Optional Pro upgrades and 7-day trials are processed via <a href="https://extensionpay.com/privacy" target="_blank" rel="noopener">ExtensionPay</a> and <a href="https://stripe.com/privacy" target="_blank" rel="noopener">Stripe</a>:</p>
+  <h2>2. Payment &amp; License Data (Dodo Payments)</h2>
+  <p>Optional Pro upgrades are processed via <a href="https://dodopayments.com/privacy-policy" target="_blank" rel="noopener">Dodo Payments</a>, our Merchant of Record:</p>
   <ul>
-    <li>ExtensionPay stores a randomly generated extension API key in <code>chrome.storage.sync</code> to check license status across your signed-in Chrome profiles.</li>
-    <li>When you start a trial, purchase a license, or restore a previous purchase, ExtensionPay and Stripe collect your email address and payment details strictly to process the transaction, send receipts, and restore your license. We never see or store your card number.</li>
+    <li>When you purchase a Lifetime Pro license, Dodo Payments processes your payment, handles applicable sales tax/VAT, and emails you a unique License Key. We never see or store your card number.</li>
+    <li>When you paste your License Key into the extension, the extension sends only your License Key and an anonymous browser label (e.g., <code>AdVault Chrome Extension (Chrome)</code>) directly to Dodo Payments' license API (<code>dodopayments.com/licenses/activate</code> and <code>/licenses/validate</code>) to verify your license, and caches the activation state locally in <code>chrome.storage.sync</code> so it works offline and across your signed-in Chrome profiles.</li>
+    <li>The optional 7-day free trial is tracked purely locally in <code>chrome.storage.sync</code> and requires no email address, account, or credit card.</li>
   </ul>
 
   <h2>3. Chrome Web Store Limited Use &amp; Non-Affiliation</h2>
